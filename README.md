@@ -1,34 +1,66 @@
-# SofaHero
-
-**Bring your TV home screen to life.**
-
-SofaHero is a lightweight companion for [Projectivy Launcher](https://github.com/spocky/miproja1) and [Sofadrop](https://github.com/rfmarcos/sofadrop) on Android TV.
-
 <p align="center">
-  <img src="preview.jpg" alt="SofaHero preview" width="100%">
+  <img src="docs/images/icon.png" width="110" alt="SofaHero icon">
 </p>
 
-**[Download APK](../../releases/latest)**
+<h1 align="center">SofaHero</h1>
+
+<p align="center"><b>Bring your TV home screen to life.</b></p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>Download APK</b></a> ·
+  <a href="../../releases">Releases</a> ·
+  <a href="PRIVACY.md">Privacy policy</a>
+</p>
+
+SofaHero is a plugin designed specifically for [Projectivy Launcher](https://github.com/spocky/miproja1) and [Sofadrop](https://github.com/rfmarcos/sofadrop) on Android TV. It turns your TV's home screen into an interactive showcase of movies and TV shows, letting you browse titles with your remote, explore their details and open them directly from the Hero.
+
+![SofaHero on Android TV](docs/images/preview.jpg)
+
+## What you need
+
+| Requirement | Details |
+|---|---|
+| Android TV | Designed for Android TV 12. |
+| [Projectivy Launcher](https://github.com/spocky/miproja1) | A version that supports external wallpaper providers. |
+| [Sofadrop](https://github.com/rfmarcos/sofadrop) | Provides the movie and TV show wallpapers. |
+| Accessibility | Enable SofaHero Controller for remote control interactions. |
 
 ## Features
 
-- Remote-friendly hero browsing with Watch Now and title information.
-- Cast, synopsis, trailers and related titles.
-- Customizable buttons, position, appearance and seasonal themes.
-- On-demand metadata, local settings and memory-conscious resource management.
-- Seven interface languages; no Google Play services required.
+- **Interactive Poster:** Browse movie and TV show wallpapers with your remote, without leaving the home screen.
+- **Watch Now:** A customizable action button for opening a title in a compatible external app.
+- **Title details:** Synopsis, cast, release dates, trailers and related titles.
+- **Appearance:** Adjustable button style, size, position, glow and animation settings.
 
-## Getting started
+## Installation
 
-1. Install Projectivy Launcher, Sofadrop and SofaHero.
-2. Configure Sofadrop and select SofaHero in Projectivy's wallpaper settings.
-3. Enable SofaHero Controller in Android Accessibility settings.
-4. Configure the appearance and optional metadata service in SofaHero.
+1. Install [Projectivy Launcher](https://github.com/spocky/miproja1) and [Sofadrop](https://github.com/rfmarcos/sofadrop).
+2. Download and install the [**latest version apps**](../../releases/latest) on your TV.
+3. Configure Sofadrop, then select **SofaHero** as the wallpaper provider in Projectivy Launcher.
+4. Enable **SofaHero Controller** in Android's accessibility settings.
+5. Open SofaHero and configure it according to your preferences.
 
-Designed for Android TV 12; Android 8.0 (API 26) is the manifest minimum, not a guarantee of compatibility. A Projectivy version that supports external wallpaper providers is required. Playback requires a compatible external app. SofaHero is not a streaming service.
+## Using SofaHero
 
-## Privacy & license
+Press **Up** from the apps row to enter the Hero, use **Left** and **Right** to browse wallpapers, and press **Down** to return to the apps row.
 
-[Privacy policy](PRIVACY.md) · [License](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES.txt)
+Playback requires a compatible external app. SofaHero is not a streaming service.
 
-This repository distributes the Public APK through GitHub Releases. SofaHero is an independent project by Klonoa, not affiliated with Projectivy, Sofadrop, Google, Apple or TMDB.
+## Privacy
+
+SofaHero is designed to work locally on your TV. See the [privacy policy](PRIVACY.md) for details about accessibility, local storage and external services.
+
+## Support
+
+Bug reports and suggestions are welcome in the [issues](../../issues). When reporting a problem, include your TV model, Android version and the versions of SofaHero, Projectivy Launcher and Sofadrop.
+
+## License
+
+SofaHero is licensed under the Apache License 2.0.
+
+Movie and TV show information from [TMDB](https://www.themoviedb.org/). This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+Third-party libraries, artwork, icons and trademarks
+remain subject to their respective licenses and ownership.
+
+See [Third-party notices](THIRD_PARTY_NOTICES.txt) for attribution and licensing information.
