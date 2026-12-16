@@ -1,4 +1,4 @@
-# Privacy policy — SofaHero Public
+# Privacy policy
 
 This policy describes the behavior of SofaHero Public 0.0.1 (versionCode 55). It does not cover Projectivy Launcher, Sofadrop, external media players or GitHub.
 
