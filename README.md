@@ -20,10 +20,10 @@ SofaHero is a plugin designed specifically for [Projectivy Launcher](https://git
 
 | Requirement | Details |
 |---|---|
-| Android TV | Designed for Android TV 12. |
-| [Projectivy Launcher](https://github.com/spocky/miproja1) | A version that supports external wallpaper providers. |
-| [Sofadrop](https://github.com/rfmarcos/sofadrop) | Provides the movie and TV show wallpapers. |
-| Accessibility | Enable SofaHero Controller for remote control interactions. |
+| **Android TV** | Designed for Android TV 12. |
+| **[Projectivy Launcher](https://github.com/spocky/miproja1)** | A compatible version with external wallpaper provider support (requires Premium). |
+| **[Sofadrop](https://github.com/rfmarcos/sofadrop)** | Installed and configured to generate movie and TV show wallpapers for SofaHero. |
+| **Accessibility Service** | Enable SofaHero Controller for remote control interactions. |
 
 ## Features
 
@@ -44,11 +44,11 @@ SofaHero is a plugin designed specifically for [Projectivy Launcher](https://git
 
 Press **Up** from the apps row to enter the Hero, use **Left** and **Right** to browse wallpapers, and press **Down** to return to the apps row.
 
-Playback requires a compatible external app. SofaHero is not a streaming service.
+Playback options depend on your Sofadrop settings. SofaHero is not a streaming service.
 
 ## Privacy
 
-SofaHero is designed to work locally on your TV. See the [privacy policy](PRIVACY.md) for details about accessibility, local storage and external services.
+SofaHero is designed not to collect any user data. Third-party services are subject to their own privacy policies and terms of service. For more information, see the [privacy policy](PRIVACY.md).
 
 ## Support
 
