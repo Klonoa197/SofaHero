@@ -7,6 +7,14 @@
 <p align="center"><b>Bring your TV home screen to life.</b></p>
 
 <p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/Klonoa197/SofaHero?label=release&amp;logo=github&amp;color=FB8B2F&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Latest release"></a>
+  <a href="../../releases"><img src="https://img.shields.io/github/downloads/Klonoa197/SofaHero/total?label=downloads&amp;logo=github&amp;color=F76B3B&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/Platform-Android%20TV-3DDC84?logo=android&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Android TV">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-526D82?style=for-the-badge&amp;labelColor=0F0F1F" alt="Apache License 2.0"></a>
+  <a href="https://aftv.news/1234567"><img src="https://img.shields.io/badge/Downloader-1234567-F44C46?logo=android&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Downloader code 7712516"></a>
+</p>
+
+<p align="center">
   <a href="../../releases/latest"><b>Download APK</b></a> ·
   <a href="../../releases">Releases</a> ·
   <a href="PRIVACY.md">Privacy policy</a>
@@ -15,6 +23,7 @@
 SofaHero is a plugin designed specifically for [Projectivy Launcher](https://github.com/spocky/miproja1) and [Sofadrop](https://github.com/rfmarcos/sofadrop) on Android TV. It turns your TV's home screen into an interactive showcase of movies and TV shows, letting you browse titles with your remote, explore their details and open them directly from the Hero.
 
 ![SofaHero on Android TV](docs/images/preview.jpg)
+
 
 ## What you need
 
